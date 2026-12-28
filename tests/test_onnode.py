@@ -56,7 +56,7 @@ def test_running_image_id_is_none_without_a_container():
 
 
 def test_pin_ref_adds_the_running_id_only_to_a_tag_only_ref():
-    tag_only = parse_image_ref("skgentis/skgentis:420d9ea3")
+    tag_only = parse_image_ref("clientapp/clientapp:420d9ea3")
     pinned = onnode.pin_ref(tag_only, "sha256:abc")
     assert pinned.tag == "420d9ea3" and pinned.digest == "sha256:abc"
     digest_ref = parse_image_ref("127.0.0.1:5000/w:1@sha256:def")
