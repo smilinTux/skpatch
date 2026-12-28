@@ -1,7 +1,7 @@
 """Scan an image on the swarm node that runs it.
 
 Some images can't be pulled from the operator host: they were built on an
-estate node and never pushed (``skgentis/skgentis:<sha>`` on a single-node
+estate node and never pushed (``clientapp/clientapp:<sha>`` on a single-node
 estate, ``skfence-prod-error-pages:latest``), or they name an estate-local
 registry such as ``127.0.0.1:5000/...``. For those, ``skpatch sbom --on-node``
 finds the node running the service's task and runs the same pinned Trivy
